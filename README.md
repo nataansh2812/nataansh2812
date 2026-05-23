@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi, I'm Nataansh Kayasth 👋
 
-<!--
-**nataansh2812/nataansh2812** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech in Artificial Intelligence & Data Science  
+🤖 Interested in AI, Robotics, and Emerging Technologies  
+💻 Learning Python, Java, Arduino, Data Structures, and DBMS  
+🚀 Building robotics and AI-based projects  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- Python
+- Java
+- Arduino
+- SQL
+- C / C++
+- NumPy
+- Git & GitHub
+
+---
+
+## Current Projects
+- Gesture Controlled Bluetooth Car
+- Autonomous Maze Solving Robot
+- A* Path Finding Visualizer
+
+---
+
+## Areas of Interest
+- Artificial Intelligence
+- Robotics
+- Computer Vision
+- Automation
+- Data Science
+
+---
+
+## Goals
+- Build advanced AI + Robotics projects
+- Contribute to open-source
+- Prepare for higher studies and research in AI
+
+---
+
+## Connect With Me
+- GitHub: https://github.com/nataansh2812
